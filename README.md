@@ -179,6 +179,13 @@ Built iteratively on `main` using **CodeZero** (`Claude Sonnet 5.5`) with explic
 - **Editable Role Templates UI:** Allow engineering leads to customize default starter checklists per role directly from a settings view rather than editing `roleTemplates.js`.
 - **Due Dates & Slack/Email Reminders:** Add target completion dates per onboarding milestone (`Day 1`, `Week 1`, `Day 30`) with automated overdue notifications.
 ---
+### Video Walkthrough
+
+
+https://github.com/user-attachments/assets/d845277d-42c3-41e3-ba19-7276e005f699
+
+
+---
 ## Screenshots
 
 ### Cohort Dashboard & Filters
