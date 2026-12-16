@@ -178,6 +178,7 @@ Built iteratively on `main` using **CodeZero** (`Claude Sonnet 5.5`) with explic
 - **Authentication & Role-Based Access Control:** Add mentor/admin login (JWT or OAuth) so only assigned mentors or engineering managers can delete engineers or modify templates.
 - **Editable Role Templates UI:** Allow engineering leads to customize default starter checklists per role directly from a settings view rather than editing `roleTemplates.js`.
 - **Due Dates & Slack/Email Reminders:** Add target completion dates per onboarding milestone (`Day 1`, `Week 1`, `Day 30`) with automated overdue notifications.
+---
 ## Screenshots
 
 ### Cohort Dashboard & Filters
